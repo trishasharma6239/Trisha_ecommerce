@@ -6733,3 +6733,778 @@ WHERE users.id = %(pk_1)s
 2026-05-19 15:50:51,188 - INFO - sqlalchemy.engine.Engine - [generated in 0.00037s] {'pk_1': 'd53383ae-89bb-41df-991e-143c2df5d354'}
 2026-05-19 15:50:51,189 - INFO - ecommerce_api - User verified: abhi200326@gmail.com
 2026-05-19 15:50:51,193 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:35:05,201 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:35:05,202 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:05,203 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:35:05,203 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:05,204 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:35:05,204 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:05,205 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:35:05,211 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:05,211 - INFO - sqlalchemy.engine.Engine - [generated in 0.00054s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:05,213 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:05,214 - INFO - sqlalchemy.engine.Engine - [cached since 0.003256s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:05,215 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:05,215 - INFO - sqlalchemy.engine.Engine - [cached since 0.004562s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:05,218 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:05,218 - INFO - sqlalchemy.engine.Engine - [generated in 0.00044s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:05,220 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:05,221 - INFO - sqlalchemy.engine.Engine - [cached since 0.002663s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:05,222 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:35:06,457 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:35:06,458 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:06,459 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:35:06,459 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:06,460 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:35:06,461 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:35:06,462 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:35:06,471 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:06,471 - INFO - sqlalchemy.engine.Engine - [generated in 0.00045s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:06,474 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:06,475 - INFO - sqlalchemy.engine.Engine - [cached since 0.003961s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:06,477 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:06,478 - INFO - sqlalchemy.engine.Engine - [cached since 0.006866s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:06,483 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:06,483 - INFO - sqlalchemy.engine.Engine - [generated in 0.00039s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:06,485 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:35:06,485 - INFO - sqlalchemy.engine.Engine - [cached since 0.002801s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:35:06,486 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:35:28,729 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:35:28,732 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:35:28,733 - INFO - sqlalchemy.engine.Engine - [generated in 0.00032s] {'email_1': 'abhi200326@gmail.com', 'param_1': 1}
+2026-05-19 16:35:28,737 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:35:28,738 - ERROR - ecommerce_api - Registration failed
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedColumn: column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/trisha_ecommerce/app/services/auth_service.py", line 21, in register_user
+    ).first()
+      ^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2766, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2864, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'email_1': 'abhi200326@gmail.com', 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-19 16:35:28,760 - ERROR - ecommerce_api - HTTP Error: Registration failed
+2026-05-19 16:35:56,781 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:35:56,783 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:35:56,783 - INFO - sqlalchemy.engine.Engine - [cached since 28.05s ago] {'email_1': 'abhi2020326@gmail.com', 'param_1': 1}
+2026-05-19 16:35:56,785 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:35:56,786 - ERROR - ecommerce_api - Registration failed
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedColumn: column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/trisha_ecommerce/app/services/auth_service.py", line 21, in register_user
+    ).first()
+      ^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2766, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2864, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'email_1': 'abhi2020326@gmail.com', 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-19 16:35:56,793 - ERROR - ecommerce_api - HTTP Error: Registration failed
+2026-05-19 16:36:11,973 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:36:11,975 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:36:11,980 - INFO - sqlalchemy.engine.Engine - [cached since 43.25s ago] {'email_1': 'abhi2020326@gmail.com', 'param_1': 1}
+2026-05-19 16:36:11,986 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:36:11,989 - ERROR - ecommerce_api - Registration failed
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedColumn: column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/trisha_ecommerce/app/services/auth_service.py", line 21, in register_user
+    ).first()
+      ^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2766, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2864, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) column users.updated_at does not exist
+LINE 1: ..._is_active, users.created_at AS users_created_at, users.upda...
+                                                             ^
+HINT:  Perhaps you meant to reference the column "users.created_at".
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'email_1': 'abhi2020326@gmail.com', 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-19 16:36:12,002 - ERROR - ecommerce_api - HTTP Error: Registration failed
+2026-05-19 16:38:04,942 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:38:04,943 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:38:04,944 - INFO - sqlalchemy.engine.Engine - [cached since 156.2s ago] {'email_1': 'abhi200326@gmail.com', 'param_1': 1}
+2026-05-19 16:38:04,949 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:38:04,949 - ERROR - ecommerce_api - Registration failed
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+psycopg2.errors.UndefinedTable: relation "users" does not exist
+LINE 2: FROM users 
+             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ditsdev151/trisha_ecommerce1/trisha_ecommerce/app/services/auth_service.py", line 21, in register_user
+    ).first()
+      ^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2766, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2864, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "/home/ditsdev151/trisha_ecommerce1/.venv/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedTable) relation "users" does not exist
+LINE 2: FROM users 
+             ^
+
+[SQL: SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'email_1': 'abhi200326@gmail.com', 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-19 16:38:04,954 - ERROR - ecommerce_api - HTTP Error: Registration failed
+2026-05-19 16:42:28,572 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:42:28,573 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:42:28,574 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:42:28,574 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:42:28,574 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:42:28,575 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:42:28,575 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:42:28,582 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:42:28,582 - INFO - sqlalchemy.engine.Engine - [generated in 0.00040s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:42:28,584 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:42:28,584 - INFO - sqlalchemy.engine.Engine - [cached since 0.002501s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:42:28,585 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:42:28,585 - INFO - sqlalchemy.engine.Engine - [cached since 0.003665s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:42:28,588 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:42:28,588 - INFO - sqlalchemy.engine.Engine - [generated in 0.00024s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:42:28,590 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:42:28,590 - INFO - sqlalchemy.engine.Engine - [cached since 0.001827s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:42:28,592 - INFO - sqlalchemy.engine.Engine - 
+CREATE TABLE users (
+	id VARCHAR(36) NOT NULL, 
+	name VARCHAR(100) NOT NULL, 
+	email VARCHAR(255) NOT NULL, 
+	phone VARCHAR(15) NOT NULL, 
+	password VARCHAR NOT NULL, 
+	role userrole NOT NULL, 
+	is_verified BOOLEAN, 
+	is_active BOOLEAN, 
+	created_at INTEGER, 
+	updated_at INTEGER, 
+	PRIMARY KEY (id), 
+	UNIQUE (email), 
+	UNIQUE (phone)
+)
+
+
+2026-05-19 16:42:28,592 - INFO - sqlalchemy.engine.Engine - [no key 0.00025s] {}
+2026-05-19 16:42:28,601 - INFO - sqlalchemy.engine.Engine - CREATE INDEX ix_users_id ON users (id)
+2026-05-19 16:42:28,601 - INFO - sqlalchemy.engine.Engine - [no key 0.00059s] {}
+2026-05-19 16:42:28,603 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:44:41,024 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:44:41,024 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:41,026 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:44:41,026 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:41,027 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:44:41,027 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:41,028 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:44:41,035 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:41,035 - INFO - sqlalchemy.engine.Engine - [generated in 0.00037s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:41,037 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:41,038 - INFO - sqlalchemy.engine.Engine - [cached since 0.002898s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:41,039 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:41,039 - INFO - sqlalchemy.engine.Engine - [cached since 0.004256s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:41,042 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:41,043 - INFO - sqlalchemy.engine.Engine - [generated in 0.00038s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:41,045 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:41,045 - INFO - sqlalchemy.engine.Engine - [cached since 0.002587s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:41,046 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:44:42,351 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:44:42,351 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:42,352 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:44:42,352 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:42,353 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:44:42,353 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:42,354 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:44:42,359 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:42,360 - INFO - sqlalchemy.engine.Engine - [generated in 0.00031s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:42,361 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:42,362 - INFO - sqlalchemy.engine.Engine - [cached since 0.002364s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:42,362 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:42,363 - INFO - sqlalchemy.engine.Engine - [cached since 0.003355s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:42,366 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:42,366 - INFO - sqlalchemy.engine.Engine - [generated in 0.00037s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:42,368 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:42,368 - INFO - sqlalchemy.engine.Engine - [cached since 0.00219s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:42,369 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:44:47,531 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:44:47,531 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:47,533 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:44:47,533 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:47,534 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:44:47,534 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:47,535 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:44:47,540 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:47,540 - INFO - sqlalchemy.engine.Engine - [generated in 0.00032s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:47,542 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:47,542 - INFO - sqlalchemy.engine.Engine - [cached since 0.002485s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:47,543 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:47,544 - INFO - sqlalchemy.engine.Engine - [cached since 0.003588s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:47,546 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:47,546 - INFO - sqlalchemy.engine.Engine - [generated in 0.00028s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:47,548 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:47,548 - INFO - sqlalchemy.engine.Engine - [cached since 0.002215s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:47,549 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:44:59,445 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:44:59,445 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:59,447 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:44:59,447 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:59,449 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:44:59,449 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:44:59,450 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:44:59,458 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:59,458 - INFO - sqlalchemy.engine.Engine - [generated in 0.00069s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:59,461 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:59,461 - INFO - sqlalchemy.engine.Engine - [cached since 0.003765s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:59,462 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:59,463 - INFO - sqlalchemy.engine.Engine - [cached since 0.005306s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:59,467 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:59,468 - INFO - sqlalchemy.engine.Engine - [generated in 0.00068s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:59,470 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:44:59,471 - INFO - sqlalchemy.engine.Engine - [cached since 0.003712s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:44:59,472 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:46:11,471 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:46:11,471 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:11,473 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:46:11,473 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:11,474 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:46:11,474 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:11,475 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:46:11,483 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:11,483 - INFO - sqlalchemy.engine.Engine - [generated in 0.00063s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:11,486 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:11,487 - INFO - sqlalchemy.engine.Engine - [cached since 0.00475s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:11,490 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:11,490 - INFO - sqlalchemy.engine.Engine - [cached since 0.007735s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:11,496 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:11,496 - INFO - sqlalchemy.engine.Engine - [generated in 0.00073s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:11,501 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:11,501 - INFO - sqlalchemy.engine.Engine - [cached since 0.005444s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:11,502 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:46:17,051 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:46:17,051 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:17,052 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:46:17,052 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:17,053 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:46:17,053 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:46:17,054 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:46:17,058 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:17,059 - INFO - sqlalchemy.engine.Engine - [generated in 0.00031s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:17,061 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:17,061 - INFO - sqlalchemy.engine.Engine - [cached since 0.002769s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:17,062 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:17,063 - INFO - sqlalchemy.engine.Engine - [cached since 0.004184s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:17,066 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:17,066 - INFO - sqlalchemy.engine.Engine - [generated in 0.00029s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:17,067 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:46:17,068 - INFO - sqlalchemy.engine.Engine - [cached since 0.002177s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:46:17,069 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:47:19,543 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:47:19,543 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:19,546 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:47:19,547 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:19,554 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:47:19,554 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:19,558 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:47:19,576 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:19,576 - INFO - sqlalchemy.engine.Engine - [generated in 0.00059s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:19,581 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:19,581 - INFO - sqlalchemy.engine.Engine - [cached since 0.00504s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:19,584 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:19,587 - INFO - sqlalchemy.engine.Engine - [cached since 0.01094s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:19,594 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:19,595 - INFO - sqlalchemy.engine.Engine - [generated in 0.00039s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:19,597 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:19,597 - INFO - sqlalchemy.engine.Engine - [cached since 0.002781s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:19,599 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:47:24,349 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:47:24,349 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:24,351 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:47:24,351 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:24,352 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:47:24,352 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:24,353 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:47:24,360 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:24,360 - INFO - sqlalchemy.engine.Engine - [generated in 0.00043s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:24,363 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:24,363 - INFO - sqlalchemy.engine.Engine - [cached since 0.003168s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:24,364 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:24,364 - INFO - sqlalchemy.engine.Engine - [cached since 0.00451s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:24,368 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:24,368 - INFO - sqlalchemy.engine.Engine - [generated in 0.00033s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:24,370 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:24,370 - INFO - sqlalchemy.engine.Engine - [cached since 0.002425s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:24,371 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:47:25,925 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:47:25,925 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:25,927 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:47:25,927 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:25,928 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:47:25,928 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:25,929 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:47:25,936 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:25,936 - INFO - sqlalchemy.engine.Engine - [generated in 0.00070s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:25,939 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:25,939 - INFO - sqlalchemy.engine.Engine - [cached since 0.003547s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:25,941 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:25,941 - INFO - sqlalchemy.engine.Engine - [cached since 0.005185s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:25,945 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:25,945 - INFO - sqlalchemy.engine.Engine - [generated in 0.00041s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:25,947 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:25,947 - INFO - sqlalchemy.engine.Engine - [cached since 0.002654s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:25,948 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:47:28,405 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:47:28,405 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:28,406 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:47:28,406 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:28,407 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:47:28,407 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:47:28,408 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:47:28,414 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:28,414 - INFO - sqlalchemy.engine.Engine - [generated in 0.00036s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:28,416 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:28,417 - INFO - sqlalchemy.engine.Engine - [cached since 0.003136s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:28,418 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:28,418 - INFO - sqlalchemy.engine.Engine - [cached since 0.004505s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:28,423 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:28,425 - INFO - sqlalchemy.engine.Engine - [generated in 0.00205s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:28,427 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:47:28,427 - INFO - sqlalchemy.engine.Engine - [cached since 0.004038s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:47:28,428 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:48:30,371 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:48:30,371 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:30,373 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:48:30,373 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:30,374 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:48:30,374 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:30,375 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:48:30,382 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:30,382 - INFO - sqlalchemy.engine.Engine - [generated in 0.00042s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:30,385 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:30,385 - INFO - sqlalchemy.engine.Engine - [cached since 0.003118s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:30,386 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:30,386 - INFO - sqlalchemy.engine.Engine - [cached since 0.004506s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:30,390 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:30,390 - INFO - sqlalchemy.engine.Engine - [generated in 0.00033s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:30,392 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:30,392 - INFO - sqlalchemy.engine.Engine - [cached since 0.002519s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:30,393 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:48:43,956 - INFO - sqlalchemy.engine.Engine - select pg_catalog.version()
+2026-05-19 16:48:43,956 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:43,958 - INFO - sqlalchemy.engine.Engine - select current_schema()
+2026-05-19 16:48:43,958 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:43,959 - INFO - sqlalchemy.engine.Engine - show standard_conforming_strings
+2026-05-19 16:48:43,959 - INFO - sqlalchemy.engine.Engine - [raw sql] {}
+2026-05-19 16:48:43,960 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:48:43,966 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:43,966 - INFO - sqlalchemy.engine.Engine - [generated in 0.00037s] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:43,968 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:43,968 - INFO - sqlalchemy.engine.Engine - [cached since 0.002434s ago] {'table_name': 'otp_requests', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:43,969 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:43,969 - INFO - sqlalchemy.engine.Engine - [cached since 0.003727s ago] {'table_name': 'products', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:43,972 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:43,972 - INFO - sqlalchemy.engine.Engine - [generated in 0.00032s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:43,974 - INFO - sqlalchemy.engine.Engine - SELECT pg_catalog.pg_type.typname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-05-19 16:48:43,975 - INFO - sqlalchemy.engine.Engine - [cached since 0.00289s ago] {'typname_1': 'otppurpose', 'nspname_1': 'pg_catalog'}
+2026-05-19 16:48:43,976 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:50:34,312 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:50:34,316 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.email = %(email_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:50:34,316 - INFO - sqlalchemy.engine.Engine - [generated in 0.00032s] {'email_1': 'abhi200326@gmail.com', 'param_1': 1}
+2026-05-19 16:50:34,638 - INFO - sqlalchemy.engine.Engine - INSERT INTO users (id, name, email, phone, password, role, is_verified, is_active, created_at, updated_at) VALUES (%(id)s, %(name)s, %(email)s, %(phone)s, %(password)s, %(role)s, %(is_verified)s, %(is_active)s, %(created_at)s, %(updated_at)s)
+2026-05-19 16:50:34,638 - INFO - sqlalchemy.engine.Engine - [generated in 0.00055s] {'id': '4cffdd0d-20cb-49eb-b537-d8f74f0df234', 'name': 'string', 'email': 'abhi200326@gmail.com', 'phone': '5927874818', 'password': '$2b$12$j6q0Rv.G3ojYgZW8WhmBgOyeQ2k3yJ.BKqh/fIXnU4.wjiNzP9dzG', 'role': 'CUSTOMER', 'is_verified': False, 'is_active': True, 'created_at': 1779189634, 'updated_at': 1779189634}
+2026-05-19 16:50:34,643 - INFO - sqlalchemy.engine.Engine - INSERT INTO otp_requests (user_id, otp_code, purpose, expires_at, is_used, created_at, updated_at) VALUES (%(user_id)s, %(otp_code)s, %(purpose)s, %(expires_at)s, %(is_used)s, %(created_at)s, %(updated_at)s) RETURNING otp_requests.id
+2026-05-19 16:50:34,643 - INFO - sqlalchemy.engine.Engine - [generated in 0.00029s] {'user_id': '4cffdd0d-20cb-49eb-b537-d8f74f0df234', 'otp_code': '712661', 'purpose': 'REGISTER', 'expires_at': 1779189934, 'is_used': False, 'created_at': 1779189634, 'updated_at': 1779189634}
+2026-05-19 16:50:39,160 - INFO - ecommerce_api - OTP sent successfully to abhi200326@gmail.com
+2026-05-19 16:50:39,160 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:50:39,178 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:50:39,187 - INFO - sqlalchemy.engine.Engine - SELECT users.id, users.name, users.email, users.phone, users.password, users.role, users.is_verified, users.is_active, users.created_at, users.updated_at 
+FROM users 
+WHERE users.id = %(pk_1)s
+2026-05-19 16:50:39,187 - INFO - sqlalchemy.engine.Engine - [generated in 0.00208s] {'pk_1': '4cffdd0d-20cb-49eb-b537-d8f74f0df234'}
+2026-05-19 16:50:39,191 - INFO - ecommerce_api - User registered: abhi200326@gmail.com
+2026-05-19 16:50:39,196 - INFO - sqlalchemy.engine.Engine - ROLLBACK
+2026-05-19 16:51:32,361 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:51:32,362 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = %(id_1)s 
+ LIMIT %(param_1)s
+2026-05-19 16:51:32,363 - INFO - sqlalchemy.engine.Engine - [generated in 0.00038s] {'id_1': '4cffdd0d-20cb-49eb-b537-d8f74f0df234', 'param_1': 1}
+2026-05-19 16:51:32,368 - INFO - sqlalchemy.engine.Engine - SELECT otp_requests.id AS otp_requests_id, otp_requests.user_id AS otp_requests_user_id, otp_requests.otp_code AS otp_requests_otp_code, otp_requests.purpose AS otp_requests_purpose, otp_requests.expires_at AS otp_requests_expires_at, otp_requests.is_used AS otp_requests_is_used, otp_requests.created_at AS otp_requests_created_at, otp_requests.updated_at AS otp_requests_updated_at 
+FROM otp_requests 
+WHERE otp_requests.user_id = %(user_id_1)s AND otp_requests.otp_code = %(otp_code_1)s AND otp_requests.purpose = %(purpose_1)s AND otp_requests.is_used = false ORDER BY otp_requests.id DESC 
+ LIMIT %(param_1)s
+2026-05-19 16:51:32,369 - INFO - sqlalchemy.engine.Engine - [generated in 0.00048s] {'user_id_1': '4cffdd0d-20cb-49eb-b537-d8f74f0df234', 'otp_code_1': '712661', 'purpose_1': 'REGISTER', 'param_1': 1}
+2026-05-19 16:51:32,380 - INFO - sqlalchemy.engine.Engine - UPDATE otp_requests SET is_used=%(is_used)s, updated_at=%(updated_at)s WHERE otp_requests.id = %(otp_requests_id)s
+2026-05-19 16:51:32,380 - INFO - sqlalchemy.engine.Engine - [generated in 0.00038s] {'is_used': True, 'updated_at': 1779189692, 'otp_requests_id': 2}
+2026-05-19 16:51:32,381 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:51:32,387 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:51:32,392 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = %(pk_1)s
+2026-05-19 16:51:32,393 - INFO - sqlalchemy.engine.Engine - [generated in 0.00143s] {'pk_1': '4cffdd0d-20cb-49eb-b537-d8f74f0df234'}
+2026-05-19 16:51:32,397 - INFO - sqlalchemy.engine.Engine - UPDATE users SET is_verified=%(is_verified)s, updated_at=%(updated_at)s WHERE users.id = %(users_id)s
+2026-05-19 16:51:32,399 - INFO - sqlalchemy.engine.Engine - [generated in 0.00118s] {'is_verified': True, 'updated_at': 1779189692, 'users_id': '4cffdd0d-20cb-49eb-b537-d8f74f0df234'}
+2026-05-19 16:51:32,402 - INFO - sqlalchemy.engine.Engine - COMMIT
+2026-05-19 16:51:32,409 - INFO - sqlalchemy.engine.Engine - BEGIN (implicit)
+2026-05-19 16:51:32,414 - INFO - sqlalchemy.engine.Engine - SELECT users.id AS users_id, users.name AS users_name, users.email AS users_email, users.phone AS users_phone, users.password AS users_password, users.role AS users_role, users.is_verified AS users_is_verified, users.is_active AS users_is_active, users.created_at AS users_created_at, users.updated_at AS users_updated_at 
+FROM users 
+WHERE users.id = %(pk_1)s
+2026-05-19 16:51:32,415 - INFO - sqlalchemy.engine.Engine - [generated in 0.00044s] {'pk_1': '4cffdd0d-20cb-49eb-b537-d8f74f0df234'}
+2026-05-19 16:51:32,417 - INFO - ecommerce_api - User verified: abhi200326@gmail.com
+2026-05-19 16:51:32,422 - INFO - sqlalchemy.engine.Engine - ROLLBACK

@@ -23,9 +23,8 @@ def create_and_send_otp(db: Session, user_id: int, email: str, purpose):
 
         db.add(otp_obj)
         db.flush()
-
+        
         send_otp_email(email, otp_code)
-        db.commit()
 
         logger.info(f"OTP sent successfully to {email}")
 

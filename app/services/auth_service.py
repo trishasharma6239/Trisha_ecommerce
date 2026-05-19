@@ -38,7 +38,7 @@ def register_user(db: Session, user: UserRegister):
 
         db.add(new_user)
         db.flush()   # gives new_user.id before commit
-
+        
         create_and_send_otp(
             db=db,
             user_id=new_user.id,
@@ -159,6 +159,7 @@ def forgot_password(db: Session, data: ForgotPasswordRequest):
     )
 
     logger.info(f"Forgot password OTP sent: {user.email}")
+    
 
     return {
         "success": True,

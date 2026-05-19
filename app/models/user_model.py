@@ -30,7 +30,7 @@ class User(Base):
     default=lambda: int(time.time())
 )
 
-updated_at = Column(
+    updated_at = Column(
     Integer,
     default=lambda: int(time.time()),
     onupdate=lambda: int(time.time())
