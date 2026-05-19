@@ -1,9 +1,10 @@
 from fastapi import APIRouter, Depends, status
 from sqlalchemy.orm import Session
-
+from app.enums.user_enum import UserRole
 from app.config.database import get_db
-from app.schemas.user_schema import UserRegister, UserLogin
+from app.schemas.user_schema import UserRegister, UserLogin,UserResponse
 from app.schemas.otp_schema import VerifyRegisterOTP, ForgotPasswordRequest, ResetPasswordRequest
+from app.models.user_model import User
 from app.services.auth_service import (
     register_user,
     verify_register_otp,
@@ -14,11 +15,11 @@ from app.services.auth_service import (
 
 router = APIRouter(
     prefix="/auth",
-    tags=["Auth"]
+    tags=["Authentication"]
 )
 
 
-@router.post( "/register",status_code=status.HTTP_201_CREATED)
+@router.post( "/register",response_model=UserResponse,status_code=status.HTTP_201_CREATED)
 def register(
     user: UserRegister,
     db: Session = Depends(get_db)

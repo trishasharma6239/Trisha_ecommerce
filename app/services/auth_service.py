@@ -17,8 +17,7 @@ from app.services.otp_service import create_and_send_otp, verify_otp_code
 def register_user(db: Session, user: UserRegister):
     try:
         existing_user = db.query(User).filter(
-            (User.email == user.email) |
-            (User.phone == user.phone)
+            (User.email == user.email) 
         ).first()
 
         if existing_user:
@@ -32,12 +31,13 @@ def register_user(db: Session, user: UserRegister):
             email=user.email,
             phone=user.phone,
             password=hash_password(user.password),
+            role=user.role,
             is_verified=False,
             is_active=True
         )
 
         db.add(new_user)
-        db.flush()
+        db.flush()   # gives new_user.id before commit
 
         create_and_send_otp(
             db=db,
@@ -51,13 +51,10 @@ def register_user(db: Session, user: UserRegister):
 
         logger.info(f"User registered: {new_user.email}")
 
-        return {
-            "success": True,
-            "message": "Registration successful. OTP sent to email.",
-            "user_id": new_user.id
-        }
+        return new_user
 
     except HTTPException:
+        db.rollback()
         raise
 
     except Exception:
@@ -68,10 +65,9 @@ def register_user(db: Session, user: UserRegister):
             detail="Registration failed"
         )
 
-
 def verify_register_otp(db: Session, data: VerifyRegisterOTP):
     user = db.query(User).filter(
-        User.email == data.email
+        User.id == data.user_id
     ).first()
 
     if not user:

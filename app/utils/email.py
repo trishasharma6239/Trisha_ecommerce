@@ -22,18 +22,25 @@ PASSWORD = _env_value("EMAIL_PASS")
 
 def send_otp_email(to_email, otp):
     if not EMAIL or not PASSWORD:
-        raise ValueError("Email credentials are not configured properly.")
+        raise ValueError(f"Email credentials missing. EMAIL={EMAIL}, PASSWORD={'*' * len(PASSWORD) if PASSWORD else 'None'}")
 
-    subject = "Your OTP Code"
-    body = f"Your OTP is {otp}"
+    try:
+        subject = "Your OTP Code"
+        body = f"Your OTP is {otp}"
 
-    msg = MIMEText(body)
-    msg["Subject"] = subject
-    msg["From"] = EMAIL
-    msg["To"] = to_email
+        msg = MIMEText(body)
+        msg["Subject"] = subject
+        msg["From"] = EMAIL
+        msg["To"] = to_email
 
-    server = smtplib.SMTP(EMAIL_HOST, EMAIL_PORT)
-    server.starttls()
-    server.login(EMAIL, PASSWORD)
-    server.sendmail(EMAIL, to_email, msg.as_string())
-    server.quit()
+        print(f"Connecting to {EMAIL_HOST}:{EMAIL_PORT}")  # DEBUG
+        server = smtplib.SMTP(EMAIL_HOST, EMAIL_PORT)
+        server.starttls()
+        print(f"Logging in as {EMAIL}")  # DEBUG
+        server.login(EMAIL, PASSWORD)
+        server.sendmail(EMAIL, to_email, msg.as_string())
+        server.quit()
+        print(f"Email sent to {to_email}")  # DEBUG
+    except Exception as e:
+        print(f"EMAIL ERROR: {type(e).__name__}: {e}")  # DEBUG
+        raise

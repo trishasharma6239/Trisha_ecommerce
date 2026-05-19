@@ -6,6 +6,7 @@ from app.models.otp_model import OTPRequest
 from app.utils.otp_generator import generate_otp
 from app.utils.email import send_otp_email
 from app.utils.logger import logger
+import time
 
 
 def create_and_send_otp(db: Session, user_id: int, email: str, purpose):
@@ -16,7 +17,7 @@ def create_and_send_otp(db: Session, user_id: int, email: str, purpose):
             user_id=user_id,
             otp_code=otp_code,
             purpose=purpose,
-            expires_at=datetime.utcnow() + timedelta(minutes=5),
+            expires_at=int(time.time()) + (5 * 60),            
             is_used=False
         )
 
@@ -56,7 +57,7 @@ def verify_otp_code(db: Session, user_id: int, otp_code: str, purpose):
             detail="Invalid OTP"
         )
 
-    if otp_obj.expires_at < datetime.utcnow():
+    if otp_obj.expires_at < int(time.time()):
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail="OTP expired"
